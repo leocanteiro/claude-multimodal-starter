@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "claude-multimodal-starter"
+version = "0.1.0"
+description = "Batteries-included starter kit for multimodal Claude API apps (text + images + PDFs)."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+    { name = "Leonardo Canteiro" },
+]
+keywords = ["claude", "anthropic", "llm", "multimodal", "vision", "pdf", "ai"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Software Development :: Libraries",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+    "anthropic>=0.40.0",
+    "python-dotenv>=1.0.0",
+    "httpx>=0.27.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/leocanteiro/claude-multimodal-starter"
+Repository = "https://github.com/leocanteiro/claude-multimodal-starter"
+Issues = "https://github.com/leocanteiro/claude-multimodal-starter/issues"
+
+[project.scripts]
+claude-multimodal = "claude_multimodal.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
